@@ -1,0 +1,15 @@
+Copyright (c) 2026 KΛRMA Research. All rights reserved.
+
+You may download this package, build it and run it, without modification or
+with modifications for your own use, in order to verify the certificate or to
+review the verifier. You may cite the package and quote from it.
+
+Any other use, including redistribution of the package or of parts of it,
+requires prior written permission of KΛRMA Research.
+
+THE PACKAGE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED. THE COPYRIGHT HOLDER IS NOT LIABLE FOR ANY CLAIM OR DAMAGES ARISING
+FROM ITS USE.
+
+The dependencies named in Cargo.lock are not part of this package and are
+distributed by their authors under their own licences.

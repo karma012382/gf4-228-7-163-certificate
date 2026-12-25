@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you refer to this certificate, please cite it as below."
+type: software
+title: "A linear [228,7,163] code over GF(4): verification package"
+version: 0.1.0
+date-released: 2026-12-25
+doi: 10.5281/zenodo.25628269
+authors:
+  - name: "KΛRMA Research"
+abstract: >-
+  Verification-only package for a Halo2 zero-knowledge proof that a linear code
+  over GF(4) of length 228, dimension 7 and minimum distance at least 163
+  exists. To our knowledge, as of 25 December 2026, this is the first linear
+  [228,7,163] code over GF(4); the table of Grassl gave 162 as the lower bound
+  for these parameters on that date. The result is subject to the assumptions
+  of the proof system.
+keywords:
+  - linear codes
+  - minimum distance
+  - finite projective geometry
+  - zero-knowledge proof
+  - Halo2
+references:
+  - type: database
+    title: "Bounds on the minimum distance of linear codes and quantum codes"
+    authors:
+      - family-names: Grassl
+        given-names: Markus
+    url: "https://www.codetables.de"
+    date-accessed: 2026-12-25
