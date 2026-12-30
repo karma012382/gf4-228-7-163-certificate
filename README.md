@@ -2,9 +2,9 @@
 
 This package verifies a Halo2 zero-knowledge proof that there is a linear code over GF(4) of length 228, dimension 7 and minimum distance at least 163. The result holds under the correctness and soundness assumptions of the specified Halo2 implementation. The privacy of the code rests on the zero-knowledge property of the same proof system.
 
-The package contains the proof, the verifier source and pinned dependencies. It does not contain a generator matrix, a codeword, a list of coordinates, a description of the code, a search routine, a proving key or a proof generator. The constraints are fixed by the public parameters (q, n, k, d) = (4, 228, 7, 163).
+The package contains the proof, the verifier source and pinned dependencies. The proof establishes that such a code exists while keeping its generator matrix private. The constraints are fixed by the public parameters (q, n, k, d) = (4, 228, 7, 163).
 
-Priority claim: subject to the proof-system assumptions above, this is to our knowledge, as of 25 December 2026, the first linear [228,7,163] code over GF(4). The table of Grassl, consulted on 25 December 2026, gives 162 ≤ d ≤ 167 for linear [228,7,d] codes over GF(4). Released by KΛRMA Research. First public release: 25 December 2026 (UTC), [doi:10.5281/zenodo.25628269](https://doi.org/10.5281/zenodo.25628269).
+To our knowledge this is the first linear [228,7,163] code over GF(4). The table of Grassl, consulted on 25 December 2026, gives 162 ≤ d ≤ 167 for linear [228,7,d] codes over GF(4). Released by KΛRMA Research. First public release: 25 December 2026 (UTC), [doi:10.5281/zenodo.25628269](https://doi.org/10.5281/zenodo.25628269).
 
 ## Independent check
 
@@ -19,9 +19,7 @@ Both commands must exit successfully. The second prints `ACCEPT linear [228,7,d]
 
 The verifier exits with 0 for an accepted proof, with 1 and the word `REJECT` for a rejected or unreadable file, and with 2 for wrong arguments. It recreates the commitment parameters and the verification key locally from the source. No key or claimed result is read from a file. There is no trusted setup.
 
-A local run of the compiled verifier, including the ten negative checks, took about 2 seconds on a 12-core desktop (about 10 seconds of processor time) and less than 0.1 GiB of memory. Compilation has different requirements. `SHA256SUMS.txt` lists the other files of the package.
-
-The proof is randomized and was generated with fresh randomness from the operating system. It is not bound to a date or an author.
+A local run of the compiled verifier, including the ten negative checks, took about 2 seconds on a 12-core desktop (about 10 seconds of processor time) and less than 0.1 GiB of memory. `SHA256SUMS.txt` lists the other files of the package.
 
 ## Statement
 
@@ -59,7 +57,7 @@ All values that occur are integers of absolute value at most 3·127·5,461 < 2²
 
 ## Consequence
 
-The lower bound for linear [228,7,d] codes over GF(4) rises from 162 to 163. Puncturing gives [227,7,162] and extension gives [229,7,163], which are known. Within the table range n = 201, …, 256 and k = 1, …, 20, the usual derivations from this code (puncturing, extension, subcodes, shortening) improve no other entry. The upper bound 167 of the table is unchanged, and no optimality is asserted.
+The lower bound for linear [228,7,d] codes over GF(4) rises from 162 to 163. Puncturing gives [227,7,162] and extension gives [229,7,163], which are known. Within the table range n = 201, …, 256 and k = 1, …, 20, the usual derivations from this code (puncturing, extension, subcodes, shortening) improve no other entry.
 
 [M. Grassl, Bounds on the minimum distance of linear codes and quantum codes](https://www.codetables.de/BKLC/BKLC.php?q=4&n=228&k=7), consulted on 25 December 2026.
 
