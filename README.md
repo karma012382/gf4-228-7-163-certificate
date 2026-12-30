@@ -62,3 +62,7 @@ The lower bound for linear [228,7,d] codes over GF(4) rises from 162 to 163. Pun
 [M. Grassl, Bounds on the minimum distance of linear codes and quantum codes](https://www.codetables.de/BKLC/BKLC.php?q=4&n=228&k=7), consulted on 25 December 2026.
 
 [Halo2 project](https://github.com/zcash/halo2)
+
+## Contact
+
+If you build on these results, please cite this release and let us know: https://thebenchmarque.com/karma-research#krForm
