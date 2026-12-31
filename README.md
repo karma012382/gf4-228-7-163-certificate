@@ -27,7 +27,7 @@ Let V be the seven-dimensional vector space over GF(4). A point is a one-dimensi
 
 The circuit states: there are integers m_p ≥ 0, one for each point p, with sum 228, such that for every hyperplane H the sum of m_p over the points p in H is at most 65.
 
-This gives the code. Choose a nonzero vector g_p in each point p and let G be the 7 × 228 matrix that has m_p columns equal to g_p. For a nonzero u in V, the word uG is zero exactly in the columns that lie in the hyperplane of u. So uG has at least 228 − 65 = 163 nonzero entries. In particular uG ≠ 0, so the rows of G are independent, and G generates a linear [228,7,d] code with d ≥ 163. Conversely, the columns of a generator matrix of any such code without zero coordinates give numbers m_p as above. The statement therefore says only that such a code exists.
+This gives the code. Choose a nonzero vector g_p in each point p and let G be the 7 × 228 matrix that has m_p columns equal to g_p. For a nonzero u in V, the word uG is zero exactly in the columns that lie in the hyperplane of u. So uG has at least 228 − 65 = 163 nonzero entries. In particular uG ≠ 0, so the rows of G are independent, and G generates a linear [228,7,d] code with d ≥ 163. Conversely, the columns of a generator matrix of any such code without zero coordinates give numbers m_p as above, and any zero column can be replaced by a nonzero vector without decreasing the minimum distance. The statement is therefore equivalent to the existence of such a code.
 
 Write GF(4) = GF(2)[w]/(w² + w + 1) and let the number a + 2b stand for a + bw. A vector x is written as the number x₀ + 4x₁ + … + 4⁶x₆. Each point is represented by its vector whose last nonzero coordinate is 1, and the points are numbered in increasing order of these numbers.
 
